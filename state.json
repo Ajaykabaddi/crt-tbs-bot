@@ -1,9 +1,10 @@
 {
  "seen": [
+  "BTC/USDT|LONG|1795914900000",
   "SOL/USDT|LONG|1793920500000",
   "SOL/USDT|SHORT|1793741400000"
  ],
  "signals_today": {
-  "2026-11-28": 0
+  "2026-11-29": 1
  }
 }
